@@ -3,7 +3,7 @@ name = "SigmaOS-data-catalog"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "data catalog model."
 upstream = []
 
 [contract]
