@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-catalog-maintenance
-description: Maintain SigmaOS-data-catalog (system): data catalog model.
+description: "Maintain SigmaOS-data-catalog (system): data catalog model."
 ---
 
 # SigmaOS-data-catalog Maintenance & Parity Skill
