@@ -7,7 +7,7 @@ description = "data catalog model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-data-catalog"]
 depends_on = []
 
 [maturity]
