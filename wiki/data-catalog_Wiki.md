@@ -4,7 +4,7 @@ data catalog model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-catalog`
 - **Maturity:** Implemented
 - **Language:** rust
 
